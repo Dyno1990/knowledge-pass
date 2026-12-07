@@ -4,6 +4,7 @@ import { Link, useLocation } from "react-router";
 import { localize, modules } from "../data/modules";
 import { useLanguage, Language } from "../contexts/LanguageContext";
 import { useTranslation } from "../hooks/useTranslation";
+import PartnerLogos from "./PartnerLogos";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -51,8 +52,8 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <Link to="/" className="flex items-center gap-2">
-            <Award className="w-8 h-8 text-blue-600" />
-            <span className="font-bold text-xl text-gray-900 hidden sm:inline">{t('platformName')}</span>
+            <PartnerLogos />
+            <span className="sr-only xl:not-sr-only xl:font-bold xl:text-xl xl:text-gray-900">{t('platformName')}</span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-4">

@@ -1,6 +1,7 @@
-import { Award, FileText, Info, Mail, Home } from "lucide-react";
+import { FileText, Info, Mail, Home } from "lucide-react";
 import { Link } from "react-router";
 import { useTranslation } from "../hooks/useTranslation";
+import PartnerLogos from "./PartnerLogos";
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -9,8 +10,8 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <Award className="w-6 h-6 text-blue-400" />
+            <div className="flex flex-col items-start gap-3 mb-4">
+              <PartnerLogos footer />
               <span className="font-bold text-lg text-white">{t('platformName')}</span>
             </div>
             <p className="text-sm text-gray-400">
