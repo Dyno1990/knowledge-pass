@@ -1,8 +1,8 @@
-export default function PartnerLogos({ footer = false }: { footer?: boolean }) {
-  const size = footer ? "h-20 w-20" : "h-12 w-12";
+export default function PartnerLogos({ footer = false, featured = false }: { footer?: boolean; featured?: boolean }) {
+  const size = featured ? "h-28 w-28 sm:h-32 sm:w-32" : footer ? "h-20 w-20" : "h-12 w-12";
 
   return (
-    <span className="flex shrink-0 items-center gap-2">
+    <span className={`flex shrink-0 items-center ${featured ? "gap-4 sm:gap-6" : "gap-2"}`}>
       <span className={`relative block ${size}`}>
         <img
           src="/wtsb-logo.png"

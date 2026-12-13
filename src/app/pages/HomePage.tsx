@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import { localize, modules } from "../data/modules";
 import * as Icons from "lucide-react";
 import { useTranslation } from "../hooks/useTranslation";
+import PartnerLogos from "../components/PartnerLogos";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Dumbbell: Icons.Dumbbell,
@@ -25,6 +26,9 @@ export default function HomePage() {
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             {t('homeSubtitle')}
           </p>
+          <div className="mt-6 inline-flex rounded-xl border border-blue-100 bg-white px-3 py-2 shadow-sm sm:px-5">
+            <PartnerLogos featured />
+          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
